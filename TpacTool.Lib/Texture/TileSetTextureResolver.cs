@@ -33,12 +33,18 @@ namespace TpacTool.Lib
 
 			var tilesetDirectory = FindTilesetDirectory(assetsDirectory);
 			if (tilesetDirectory == null)
+			{
+				SetLoadError(assets, "TileSets folder not found. Expected Modules/Native/TileSets.");
 				return 0;
+			}
 
 			var gtsPath = Path.Combine(tilesetDirectory.FullName, "Bannerlord.gts");
 			var validMaterialsPath = Path.Combine(tilesetDirectory.FullName, "ValidMaterials.xml");
 			if (!File.Exists(gtsPath) || !File.Exists(validMaterialsPath))
+			{
+				SetLoadError(assets, "TileSets folder is missing Bannerlord.gts or ValidMaterials.xml.");
 				return 0;
+			}
 
 			var sourceKey = Path.GetFullPath(gtsPath);
 			TileSetSource source;
@@ -70,7 +76,10 @@ namespace TpacTool.Lib
 
 				var virtualName = FindVirtualName(source.ValidMaterials, texture);
 				if (virtualName == null)
+				{
+					texture.TileSetLoadError = "Texture name was not found in ValidMaterials.xml.";
 					continue;
+				}
 				if (!source.Textures.TryGetValue(virtualName, out var txtr))
 				{
 					texture.TileSetLoadError = "No matching GTS texture record was found.";
@@ -111,12 +120,42 @@ namespace TpacTool.Lib
 				if (File.Exists(Path.Combine(current.FullName, "Bannerlord.gts")))
 					return current;
 
-				foreach (var name in new[] { "TileSets", "Tilesets" })
+				var directMatch = FindDirectTilesetsDirectory(current);
+				if (directMatch != null)
+					return directMatch;
+
+				var modules = String.Equals(current.Name, "Modules", StringComparison.OrdinalIgnoreCase)
+					? current
+					: new DirectoryInfo(Path.Combine(current.FullName, "Modules"));
+				if (modules.Exists)
 				{
-					var candidate = Path.Combine(current.FullName, name);
-					if (File.Exists(Path.Combine(candidate, "Bannerlord.gts")))
-						return new DirectoryInfo(candidate);
+					var moduleMatch = FindModuleTilesetsDirectory(modules);
+					if (moduleMatch != null)
+						return moduleMatch;
 				}
+			}
+			return null;
+		}
+
+		private static DirectoryInfo FindDirectTilesetsDirectory(DirectoryInfo directory)
+		{
+			foreach (var child in directory.GetDirectories())
+			{
+				if ((String.Equals(child.Name, "TileSets", StringComparison.OrdinalIgnoreCase) ||
+					String.Equals(child.Name, "Tilesets", StringComparison.OrdinalIgnoreCase)) &&
+					File.Exists(Path.Combine(child.FullName, "Bannerlord.gts")))
+					return child;
+			}
+			return null;
+		}
+
+		private static DirectoryInfo FindModuleTilesetsDirectory(DirectoryInfo modulesDirectory)
+		{
+			foreach (var moduleDirectory in modulesDirectory.GetDirectories())
+			{
+				var result = FindDirectTilesetsDirectory(moduleDirectory);
+				if (result != null)
+					return result;
 			}
 			return null;
 		}

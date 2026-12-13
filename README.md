@@ -4,7 +4,7 @@
 
 Based on [TpacTool](https://github.com/Wuan23/TpacTool), this version adds automatic TileSets texture assembly for previewing and exporting material texture slots.
 
-The app looks for `Bannerlord.gts`, `ValidMaterials.xml`, and `pages/*.gtp` in a `TileSets`/`Tilesets` directory alongside or above the selected asset package folder.
+Open the Bannerlord installation folder or a module's asset folder. The app searches module folders for `TileSets`/`Tilesets` containing `Bannerlord.gts`, `ValidMaterials.xml`, and `pages/*.gtp`.
 
 ---
 
