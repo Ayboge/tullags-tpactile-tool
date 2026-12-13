@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About_Author" xml:space="preserve">
+    <value>作者: szszss</value>
+  </data>
+  <data name="About_Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="About_Intro" xml:space="preserve">
+    <value>    TpacTool是一个用于查看《骑马与砍杀2：领主》的tpac格式资源文件并对其解包的软件。</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>版本:</value>
+  </data>
+  <data name="About_Website" xml:space="preserve">
+    <value>网站:</value>
+  </data>
+  <data name="Animation_Bones" xml:space="preserve">
+    <value>骨头数量:</value>
+  </data>
+  <data name="Animation_Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="Animation_ExportToFbx" xml:space="preserve">
+    <value>导出为FBX</value>
+  </data>
+  <data name="Animation_ExportToSingleTpac" xml:space="preserve">
+    <value>导出为单独TPAC</value>
+  </data>
+  <data name="Animation_ExportAllToFbx" xml:space="preserve">
+    <value>按骨骼导出全部动作到FBX</value>
+  </data>
+  <data name="Animation_ExportTpacToFbx" xml:space="preserve">
+    <value>导出该tpac的同骨骼动作到FBX</value>
+  </data>
+  <data name="Animation_ExportAll_SelectFolder" xml:space="preserve">
+    <value>选择导出全部动作的文件夹</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllSelectAnimFirst" xml:space="preserve">
+    <value>请先选择一个骨骼动作。</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllDone" xml:space="preserve">
+    <value>导出完成：已导出 {0} 个动作文件，跳过 {1} 个动作。</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllSkeletonNotFound" xml:space="preserve">
+    <value>骨骼未找到或未加载：{0}</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllSkipped" xml:space="preserve">
+    <value>跳过的动作（无有效骨骼）：{0}</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllSkippedMore" xml:space="preserve">
+    <value>…… 及另外 {0} 个</value>
+  </data>
+  <data name="Msgbox_AnimationExportAllFailed" xml:space="preserve">
+    <value>导出失败：{0}: {1}</value>
+  </data>
+  <data name="Animation_ExportClipsListToFbx" xml:space="preserve">
+    <value>按动画清单导出动作到FBX</value>
+  </data>
+  <data name="Animation_ExportClipsList_SelectFile" xml:space="preserve">
+    <value>选择动画清单文件</value>
+  </data>
+  <data name="Msgbox_AnimationExportClipsListEmpty" xml:space="preserve">
+    <value>清单文件中没有找到动画名称。</value>
+  </data>
+  <data name="Msgbox_AnimationExportClipsListFound" xml:space="preserve">
+    <value>动画清单：共 {0} 个名称，匹配 {1} 个，导出 {2} 个骨骼动作。</value>
+  </data>
+  <data name="Msgbox_AnimationExportClipsListNotFound" xml:space="preserve">
+    <value>在已加载包中未找到：{0}</value>
+  </data>
+  <data name="Msgbox_AnimationExportClipsListNoAnim" xml:space="preserve">
+    <value>动画清单中没有找到可导出的骨骼动作。（共 {0} 个名称，匹配 {1} 个）</value>
+  </data>
+  <data name="Msgbox_AnimationExportClipsListAnimations" xml:space="preserve">
+    <value>将要导出的骨骼动作</value>
+  </data>
+  <data name="Animation_Export_FrameRate" xml:space="preserve">
+    <value>帧率</value>
+  </data>
+  <data name="Animation_Export_FR_1" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Animation_Export_FR_1_Tooltip" xml:space="preserve">
+    <value>导出为每秒一帧，以确保建模软件在导入时不会遗漏任何帧。</value>
+  </data>
+  <data name="Animation_Export_FR_24" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="Animation_Export_FR_24_Tooltip" xml:space="preserve">
+    <value>导出为每秒24帧，此为Maya和Blender的默认帧率。
+导出的帧率应该与你使用的建模软件的帧率相匹配，导出帧率高于软件帧率会导致一些动作帧被丢失。</value>
+  </data>
+  <data name="Animation_Export_FR_25" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="Animation_Export_FR_25_Tooltip" xml:space="preserve">
+    <value>导出为每秒25帧，此为PAL规范的帧率。
+导出的帧率应该与你使用的建模软件的帧率相匹配，导出帧率高于软件帧率会导致一些动作帧被丢失。</value>
+  </data>
+  <data name="Animation_Export_FR_30" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="Animation_Export_FR_30_Tooltip" xml:space="preserve">
+    <value>导出为每秒30帧，此为3ds Max的默认帧率。
+导出的帧率应该与你使用的建模软件的帧率相匹配，导出帧率高于软件帧率会导致一些动作帧被丢失。</value>
+  </data>
+  <data name="Animation_Export_FR_60" xml:space="preserve">
+    <value>60</value>
+  </data>
+  <data name="Animation_Export_FR_60_Tooltip" xml:space="preserve">
+    <value>导出为每秒60帧，游戏中的大部分动作都以这个帧率播放。
+导出的帧率应该与你使用的建模软件的帧率相匹配，导出帧率高于软件帧率会导致一些动作帧被丢失。</value>
+  </data>
+  <data name="Animation_Info" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="Animation_Model" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="Animation_Model_FemaleHead" xml:space="preserve">
+    <value>女性头部</value>
+  </data>
+  <data name="Animation_Model_MaleHead" xml:space="preserve">
+    <value>男性头部</value>
+  </data>
+  <data name="Animation_Skeleton" xml:space="preserve">
+    <value>骨骼:</value>
+  </data>
+  <data name="Animation_Skeleton_Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="AnimationClip_Info" xml:space="preserve">
+    <value>动画剪辑</value>
+  </data>
+  <data name="AnimationClip_Duration" xml:space="preserve">
+    <value>持续时间:</value>
+  </data>
+  <data name="AnimationClip_Priority" xml:space="preserve">
+    <value>优先级:</value>
+  </data>
+  <data name="AnimationClip_Animation" xml:space="preserve">
+    <value>动画:</value>
+  </data>
+  <data name="AnimationClip_BlendIn" xml:space="preserve">
+    <value>混合进入:</value>
+  </data>
+  <data name="AnimationClip_BlendOut" xml:space="preserve">
+    <value>混合退出:</value>
+  </data>
+  <data name="AnimationClip_LeftHandPose" xml:space="preserve">
+    <value>左手姿势:</value>
+  </data>
+  <data name="AnimationClip_RightHandPose" xml:space="preserve">
+    <value>右手姿势:</value>
+  </data>
+  <data name="AnimationClip_DoNotInterpolate" xml:space="preserve">
+    <value>不插值:</value>
+  </data>
+  <data name="AnimationClip_SoundCode" xml:space="preserve">
+    <value>音效:</value>
+  </data>
+  <data name="AnimationClip_VoiceCode" xml:space="preserve">
+    <value>配音:</value>
+  </data>
+  <data name="AnimationClip_FacialAnimationId" xml:space="preserve">
+    <value>面部动画:</value>
+  </data>
+  <data name="AnimationClip_BlendsWith" xml:space="preserve">
+    <value>混合动作:</value>
+  </data>
+  <data name="AnimationClip_ContinueWith" xml:space="preserve">
+    <value>继续动作:</value>
+  </data>
+  <data name="AnimationClip_CombatParameter" xml:space="preserve">
+    <value>战斗参数:</value>
+  </data>
+  <data name="AnimationClip_UsageCount" xml:space="preserve">
+    <value>用法数量:</value>
+  </data>
+  <data name="AnimationClip_Info" xml:space="preserve">
+    <value>基本信息</value>
+  </data>
+  <data name="AnimationClip_Name" xml:space="preserve">
+    <value>名称:</value>
+  </data>
+  <data name="AnimationClip_AnimationSource" xml:space="preserve">
+    <value>动画源</value>
+  </data>
+  <data name="AnimationClip_AnimationResolved" xml:space="preserve">
+    <value>动画名称:</value>
+  </data>
+  <data name="AnimationClip_Source1" xml:space="preserve">
+    <value>源1:</value>
+  </data>
+  <data name="AnimationClip_Source2" xml:space="preserve">
+    <value>源2:</value>
+  </data>
+  <data name="AnimationClip_Source1Name" xml:space="preserve">
+    <value>源1名称:</value>
+  </data>
+  <data name="AnimationClip_Source2Name" xml:space="preserve">
+    <value>源2名称:</value>
+  </data>
+  <data name="AnimationClip_UnknownClipName" xml:space="preserve">
+    <value>未知名称:</value>
+  </data>
+  <data name="AnimationClip_GeneratedIndex" xml:space="preserve">
+    <value>生成索引:</value>
+  </data>
+  <data name="AnimationClip_Parameters" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="AnimationClip_Param1" xml:space="preserve">
+    <value>参数1:</value>
+  </data>
+  <data name="AnimationClip_Param2" xml:space="preserve">
+    <value>参数2:</value>
+  </data>
+  <data name="AnimationClip_Param3" xml:space="preserve">
+    <value>参数3:</value>
+  </data>
+  <data name="AnimationClip_StepPoints" xml:space="preserve">
+    <value>步进点</value>
+  </data>
+  <data name="AnimationClip_SoundVoice" xml:space="preserve">
+    <value>音效与配音</value>
+  </data>
+  <data name="AnimationClip_Actions" xml:space="preserve">
+    <value>动作</value>
+  </data>
+  <data name="AnimationClip_Flags" xml:space="preserve">
+    <value>标志</value>
+  </data>
+  <data name="AnimationClip_Usages" xml:space="preserve">
+    <value>剪辑用法</value>
+  </data>
+  <data name="Skeleton_Operations" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Skeleton_CopyProperties" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Skeleton_PasteProperties" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Skeleton_SaveTPAC" xml:space="preserve">
+    <value>保存TPAC</value>
+  </data>
+  <data name="Skeleton_SaveTPACAs" xml:space="preserve">
+    <value>另存为TPAC</value>
+  </data>
+  <data name="SaveFileDialog_SelectSaveFile" xml:space="preserve">
+    <value>选择保存文件</value>
+  </data>
+  <data name="AssetTree_FilterRemove_Tooltip" xml:space="preserve">
+    <value>取消检索</value>
+  </data>
+  <data name="AssetTree_Filter_Tooltip" xml:space="preserve">
+    <value>检索</value>
+  </data>
+  <data name="AssetTree_Grouped_Tooltip" xml:space="preserve">
+    <value>按照包来分组</value>
+  </data>
+  <data name="Asset_Type_Geometry" xml:space="preserve">
+    <value>几何体</value>
+  </data>
+  <data name="Asset_Type_Material" xml:space="preserve">
+    <value>材质</value>
+  </data>
+  <data name="Asset_Type_Model" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="Asset_Type_MorphAnimation" xml:space="preserve">
+    <value>变形</value>
+  </data>
+  <data name="Asset_Type_Particle" xml:space="preserve">
+    <value>粒子</value>
+  </data>
+  <data name="Asset_Type_PhysicsShape" xml:space="preserve">
+    <value>碰撞</value>
+  </data>
+  <data name="Asset_Type_ProceduralVectorField" xml:space="preserve">
+    <value>过程生成矢量场</value>
+  </data>
+  <data name="Asset_Type_Shader" xml:space="preserve">
+    <value>着色器</value>
+  </data>
+  <data name="Asset_Type_SkeletalAnimation" xml:space="preserve">
+    <value>动作</value>
+  </data>
+  <data name="Asset_Type_AnimationClip" xml:space="preserve">
+    <value>动画剪辑</value>
+  </data>
+  <data name="Asset_Type_Skeleton" xml:space="preserve">
+    <value>骨骼</value>
+  </data>
+  <data name="Asset_Type_Texture" xml:space="preserve">
+    <value>纹理</value>
+  </data>
+  <data name="Loading_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Loading_Searching" xml:space="preserve">
+    <value>正在搜索tpac文件 ...</value>
+  </data>
+  <data name="Loading_Title" xml:space="preserve">
+    <value>少女祈祷中</value>
+  </data>
+  <data name="Main_Dialog_SelectAssetPackages" xml:space="preserve">
+    <value>选择AssetPackages目录</value>
+  </data>
+  <data name="Main_Menu_File" xml:space="preserve">
+    <value>文件(_F)</value>
+  </data>
+  <data name="Main_Menu_File_Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="Main_Menu_File_OpenAssetFolder" xml:space="preserve">
+    <value>选择AssetPackages目录 ...</value>
+  </data>
+  <data name="Main_Menu_Settings" xml:space="preserve">
+    <value>设置(_N)</value>
+  </data>
+  <data name="Main_Menu_Settings_About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Main_Menu_Settings_Languages" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Main_Menu_Settings_Languages_Default" xml:space="preserve">
+    <value>系统默认</value>
+  </data>
+  <data name="Material_Dialog_SelectExportDir" xml:space="preserve">
+    <value>将使用到的非Tileset纹理导出到 ...</value>
+  </data>
+  <data name="Material_Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="Material_Export_PreferredFormat" xml:space="preserve">
+    <value>倾向的格式</value>
+  </data>
+  <data name="Material_Export_PreferredFormat_Any" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="Material_Export_PreferredFormat_Dds" xml:space="preserve">
+    <value>DDS优先</value>
+  </data>
+  <data name="Material_Export_PreferredFormat_Png" xml:space="preserve">
+    <value>PNG优先</value>
+  </data>
+  <data name="Material_Export_PreferredFormat_Tooltip" xml:space="preserve">
+    <value>优先以哪种格式导出。</value>
+  </data>
+  <data name="Material_Preview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="Material_Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Material_Properties_AlphaTest" xml:space="preserve">
+    <value>透明度阈值:</value>
+  </data>
+  <data name="Material_Properties_BlendMode" xml:space="preserve">
+    <value>混合模式:</value>
+  </data>
+  <data name="Material_Properties_Flags" xml:space="preserve">
+    <value>标志</value>
+  </data>
+  <data name="Material_Properties_Info" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="Material_Properties_Shader" xml:space="preserve">
+    <value>着色器:</value>
+  </data>
+  <data name="Material_Properties_ShaderHints" xml:space="preserve">
+    <value>着色器参数</value>
+  </data>
+  <data name="Material_Properties_ShowEmptySlots" xml:space="preserve">
+    <value>显示空缺的纹理槽</value>
+  </data>
+  <data name="Material_Properties_ShowEmptySlots_Tooltip" xml:space="preserve">
+    <value>显示未被分配纹理的纹理槽</value>
+  </data>
+  <data name="Material_Properties_Textures" xml:space="preserve">
+    <value>纹理:</value>
+  </data>
+  <data name="Material_Properties_VertexLayoutHints" xml:space="preserve">
+    <value>顶点布局参数</value>
+  </data>
+  <data name="Model_Dialog_SelectExportFile" xml:space="preserve">
+    <value>将模型导出到 ...</value>
+  </data>
+  <data name="Model_Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="Model_Export_Lod" xml:space="preserve">
+    <value>LOD</value>
+  </data>
+  <data name="Model_Export_Lod_AllLods" xml:space="preserve">
+    <value>导出全部Lod</value>
+  </data>
+  <data name="Model_Export_Lod_AllLods_Tooltip" xml:space="preserve">
+    <value>导出所有Lod。</value>
+  </data>
+  <data name="Model_Export_Lod_Only0" xml:space="preserve">
+    <value>只导出Lod0</value>
+  </data>
+  <data name="Model_Export_Lod_Only0_Tooltip" xml:space="preserve">
+    <value>只导出高模Lod 0。</value>
+  </data>
+  <data name="Model_Export_Material" xml:space="preserve">
+    <value>材质与纹理</value>
+  </data>
+  <data name="Model_Export_Material_DiffuseOnly" xml:space="preserve">
+    <value>只导出漫反射(颜色)纹理</value>
+  </data>
+  <data name="Model_Export_Material_DiffuseOnly_Tooltip" xml:space="preserve">
+    <value>只导出漫反射(即颜色)纹理，注意这个选项也会影响模型文件本身，即模型文件中的材质将不再包括除漫反射以外的纹理。</value>
+  </data>
+  <data name="Model_Export_Material_ExportSame" xml:space="preserve">
+    <value>导出至同一目录</value>
+  </data>
+  <data name="Model_Export_Material_ExportSame_Tooltip" xml:space="preserve">
+    <value>将模型使用到的纹理导出到同一目录下。</value>
+  </data>
+  <data name="Model_Export_Material_ExportSub" xml:space="preserve">
+    <value>导出至子目录</value>
+  </data>
+  <data name="Model_Export_Material_ExportSub_Tooltip" xml:space="preserve">
+    <value>将模型使用到的纹理导出到与模型同名的子目录下。</value>
+  </data>
+  <data name="Model_Export_Material_NoExport" xml:space="preserve">
+    <value>不导出</value>
+  </data>
+  <data name="Model_Export_Material_NoExport_Tooltip" xml:space="preserve">
+    <value>不导出模型使用到的纹理文件。</value>
+  </data>
+  <data name="Model_Export_Misc" xml:space="preserve">
+    <value>杂项</value>
+  </data>
+  <data name="Model_Export_Misc_FbxAsText" xml:space="preserve">
+    <value>FBX: 导出为文本</value>
+  </data>
+  <data name="Model_Export_Misc_FbxAsText_Tooltip" xml:space="preserve">
+    <value>以可读的文本格式导出模型，很多软件并不支持载入文本格式的FBX的，因此这个选项用途不大。</value>
+  </data>
+  <data name="Model_Export_Misc_FbxInMeters" xml:space="preserve">
+    <value>FBX: 以米为单位</value>
+  </data>
+  <data name="Model_Export_Misc_FbxInMeters_Tooltip" xml:space="preserve">
+    <value>默认情况下，FBX以厘米为单位，但一些软件（比如Blender）是以米为单位来导入模型。打开这个选项将以米为单位导出模型。</value>
+  </data>
+  <data name="Model_Export_Misc_FixBoneConnect" xml:space="preserve">
+    <value>DAE: 为Blender修复骨骼连接</value>
+  </data>
+  <data name="Model_Export_Misc_FixBoneConnect_Tooltip" xml:space="preserve">
+    <value>添加供Blender识别骨骼链接的元信息，即使你不勾选这个选项，通过调整Blender的DAE导入器的配置也能修复连接。</value>
+  </data>
+  <data name="Model_Export_Misc_LargerScale" xml:space="preserve">
+    <value>放大比例</value>
+  </data>
+  <data name="Model_Export_Misc_LargerScale_Tooltip" xml:space="preserve">
+    <value>放大导出模型的尺寸，对于诸如DAE之类的支持节点的格式，将会放大根节点的比例；对于OBJ这类不支持的，则会直接放大模型网格。</value>
+  </data>
+  <data name="Model_Export_Misc_NYForward" xml:space="preserve">
+    <value>负Y轴朝前</value>
+  </data>
+  <data name="Model_Export_Misc_NYForward_Tooltip" xml:space="preserve">
+    <value>默认导出的模型以+Y为正方向，勾选此选项将使导出的模型以-Y为正方向。</value>
+  </data>
+  <data name="Model_Export_Misc_YUpAxis" xml:space="preserve">
+    <value>OBJ: Y轴朝上</value>
+  </data>
+  <data name="Model_Export_Misc_YUpAxis_Tooltip" xml:space="preserve">
+    <value>默认导出的模型是以Z轴为上方向轴，然而一些OBJ导入器是以Y轴为上方向轴，勾选此选项将以Y轴朝上的格式导出OBJ模型。</value>
+  </data>
+  <data name="Model_Export_Skeleton" xml:space="preserve">
+    <value>骨骼</value>
+  </data>
+  <data name="Model_Export_Skeleton_Horse" xml:space="preserve">
+    <value>马</value>
+  </data>
+  <data name="Model_Export_Skeleton_Human" xml:space="preserve">
+    <value>人类</value>
+  </data>
+  <data name="Model_Export_Skeleton_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Model_Export_Type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Model_Export_Type_Rigged" xml:space="preserve">
+    <value>含骨骼</value>
+  </data>
+  <data name="Model_Export_Type_Static" xml:space="preserve">
+    <value>静态</value>
+  </data>
+  <data name="Model_PerMeshProperties" xml:space="preserve">
+    <value>逐网格参数</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM" xml:space="preserve">
+    <value>布料材质</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_ADM" xml:space="preserve">
+    <value>空气拖拽系数:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_AS" xml:space="preserve">
+    <value>锚定强度:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_BS" xml:space="preserve">
+    <value>抗弯刚度:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_Damping" xml:space="preserve">
+    <value>阻尼:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_Gravity" xml:space="preserve">
+    <value>重力:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_LI" xml:space="preserve">
+    <value>线性惯性:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_LVM" xml:space="preserve">
+    <value>线速度系数:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_MLV" xml:space="preserve">
+    <value>最大线速度:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_Name" xml:space="preserve">
+    <value>名称:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_ShS" xml:space="preserve">
+    <value>抗剪刚度:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_StS" xml:space="preserve">
+    <value>抗拉刚度:</value>
+  </data>
+  <data name="Model_PerMeshProperties_CM_Wind" xml:space="preserve">
+    <value>风力影响:</value>
+  </data>
+  <data name="Model_PerMeshProperties_Face" xml:space="preserve">
+    <value>面数:</value>
+  </data>
+  <data name="Model_PerMeshProperties_Flags" xml:space="preserve">
+    <value>标示</value>
+  </data>
+  <data name="Model_PerMeshProperties_HasMorph" xml:space="preserve">
+    <value>包含变形动画</value>
+  </data>
+  <data name="Model_PerMeshProperties_Info" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="Model_PerMeshProperties_IsRigged" xml:space="preserve">
+    <value>支持骨骼动画</value>
+  </data>
+  <data name="Model_PerMeshProperties_Lod" xml:space="preserve">
+    <value>Lod:</value>
+  </data>
+  <data name="Model_PerMeshProperties_Material" xml:space="preserve">
+    <value>材质:</value>
+  </data>
+  <data name="Model_PerMeshProperties_MaterialHints" xml:space="preserve">
+    <value>材质参数</value>
+  </data>
+  <data name="Model_PerMeshProperties_Name" xml:space="preserve">
+    <value>网格名:</value>
+  </data>
+  <data name="Model_PerMeshProperties_SecMat" xml:space="preserve">
+    <value>副材质:</value>
+  </data>
+  <data name="Model_PerMeshProperties_Vertex" xml:space="preserve">
+    <value>顶点数:</value>
+  </data>
+  <data name="Model_Preview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="Model_Preview_Lod" xml:space="preserve">
+    <value>LOD:</value>
+  </data>
+  <data name="Model_Preview_Show" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Msgbox_AnimationAssimpRequired" xml:space="preserve">
+    <value>无法在缺少Assimp组件的情况下导出动作。</value>
+  </data>
+  <data name="Msgbox_AssimpNotFound" xml:space="preserve">
+    <value>未能初始化Assimp，将无法导出FBX格式。</value>
+  </data>
+  <data name="Msgbox_DefaultSkeletonNotFound" xml:space="preserve">
+    <value>未能找到/加载当前动作的默认骨骼。</value>
+  </data>
+  <data name="Msgbox_DirNotExisting" xml:space="preserve">
+    <value>目录不存在</value>
+  </data>
+  <data name="Msgbox_Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Msgbox_FemaleHeadModelNotFound" xml:space="preserve">
+    <value>无法找到女性头部模型。</value>
+  </data>
+  <data name="Msgbox_HorseSkeletonNotFound" xml:space="preserve">
+    <value>无法找到马匹骨骼。</value>
+  </data>
+  <data name="Msgbox_HumanSkeletonNotFound" xml:space="preserve">
+    <value>无法找到人类骨骼。</value>
+  </data>
+  <data name="Msgbox_Info" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="Msgbox_MaleHeadModelNotFound" xml:space="preserve">
+    <value>无法找到男性头部模型。</value>
+  </data>
+  <data name="Msgbox_ModelNotSelected" xml:space="preserve">
+    <value>你需要从下拉框中选择一个模型。</value>
+  </data>
+  <data name="Msgbox_NoFileLoaded" xml:space="preserve">
+    <value>没有加载任何文件。 (子目录下没有tpac文件)</value>
+  </data>
+  <data name="Msgbox_SkeletonNotSelected" xml:space="preserve">
+    <value>你需要从下拉框中选择一个骨骼。</value>
+  </data>
+  <data name="Msgbox_TpacNotFound" xml:space="preserve">
+    <value>目录内不存在tpac文件，是否继续？ (将会搜索子目录)</value>
+  </data>
+  <data name="Msgbox_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Preview_Center" xml:space="preserve">
+    <value>焦点：</value>
+  </data>
+  <data name="Preview_Center_Geometry" xml:space="preserve">
+    <value>几何中心</value>
+  </data>
+  <data name="Preview_Center_Mass" xml:space="preserve">
+    <value>质心</value>
+  </data>
+  <data name="Preview_Center_Origin" xml:space="preserve">
+    <value>原点</value>
+  </data>
+  <data name="Preview_Center_Tooltip" xml:space="preserve">
+    <value>设置镜头旋转与缩放的焦点。</value>
+  </data>
+  <data name="Preview_Inertia" xml:space="preserve">
+    <value>鼠标惯性</value>
+  </data>
+  <data name="Preview_Inertia_Tooltip" xml:space="preserve">
+    <value>启用镜头的惯性旋转与缩放。</value>
+  </data>
+  <data name="Preview_Keepscale" xml:space="preserve">
+    <value>保持体积</value>
+  </data>
+  <data name="Preview_Keepscale_Tooltip" xml:space="preserve">
+    <value>在切换预览模型时自动缩放镜头，以使新模型在屏幕上的大小与之前相似。</value>
+  </data>
+  <data name="Preview_Lights" xml:space="preserve">
+    <value>光照：</value>
+  </data>
+  <data name="Preview_Lights_Quad" xml:space="preserve">
+    <value>四光源</value>
+  </data>
+  <data name="Preview_Lights_Single" xml:space="preserve">
+    <value>单光源</value>
+  </data>
+  <data name="Preview_Lights_Tooltip" xml:space="preserve">
+    <value>设置场景中的照明光源。</value>
+  </data>
+  <data name="Preview_Lights_Tri" xml:space="preserve">
+    <value>三光源</value>
+  </data>
+  <data name="Preview_Msg_TextureFormatUnsupported" xml:space="preserve">
+    <value>无法预览此格式的纹理: {0}</value>
+  </data>
+  <data name="Preview_Msg_TextureHasNoData" xml:space="preserve">
+    <value>这个纹理的数据储存于TileSets文件中，因此无法预览或导出。</value>
+  </data>
+  <data name="Preview_Msg_TextureSizeTooLarge" xml:space="preserve">
+    <value>纹理体积过大，无法预览 (&gt;100MB)</value>
+  </data>
+  <data name="Preview_Scale_Inertia" xml:space="preserve">
+    <value>体积惯性</value>
+  </data>
+  <data name="Preview_Scale_Inertia_Tooltip" xml:space="preserve">
+    <value>启用切换模型时镜头缩放的惯性。</value>
+  </data>
+  <data name="Preview_Showgrid" xml:space="preserve">
+    <value>显示网格</value>
+  </data>
+  <data name="Preview_Showgrid_Tooltip" xml:space="preserve">
+    <value>显示地面网格。</value>
+  </data>
+  <data name="Preview_Transition_Inertia" xml:space="preserve">
+    <value>平移惯性</value>
+  </data>
+  <data name="Preview_Transition_Inertia_Tooltip" xml:space="preserve">
+    <value>启用变换原点时镜头移动的惯性。</value>
+  </data>
+  <data name="Texture_Dialog_SelectExportFile" xml:space="preserve">
+    <value>将纹理导出到 ...</value>
+  </data>
+  <data name="Texture_Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="Texture_Export_SuggestedFormat" xml:space="preserve">
+    <value>建议的格式: {0}</value>
+  </data>
+  <data name="Texture_Flags" xml:space="preserve">
+    <value>标志</value>
+  </data>
+  <data name="Texture_Preview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="Texture_Preview_Channel" xml:space="preserve">
+    <value>颜色通道</value>
+  </data>
+  <data name="Texture_Preview_Channel_Alpha" xml:space="preserve">
+    <value>Alpha (透明度)</value>
+  </data>
+  <data name="Texture_Preview_Channel_Auto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Texture_Preview_Channel_BGray" xml:space="preserve">
+    <value>B (显示为灰度)</value>
+  </data>
+  <data name="Texture_Preview_Channel_GGray" xml:space="preserve">
+    <value>G (显示为灰度)</value>
+  </data>
+  <data name="Texture_Preview_Channel_RGray" xml:space="preserve">
+    <value>R (显示为灰度)</value>
+  </data>
+  <data name="Texture_Preview_Channel_Tooltip" xml:space="preserve">
+    <value>设置预览时显示哪些颜色。</value>
+  </data>
+  <data name="Texture_Preview_Clamp" xml:space="preserve">
+    <value>尺寸限制</value>
+  </data>
+  <data name="Texture_Preview_Clamp_Full" xml:space="preserve">
+    <value>全尺寸</value>
+  </data>
+  <data name="Texture_Preview_Clamp_Tooltip" xml:space="preserve">
+    <value>限制预览纹理的尺寸，尺寸越小加载越快。</value>
+  </data>
+  <data name="Texture_Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="Texture_Properties_Array" xml:space="preserve">
+    <value>数量:</value>
+  </data>
+  <data name="Texture_Properties_Format" xml:space="preserve">
+    <value>格式:</value>
+  </data>
+  <data name="Texture_Properties_Info" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="Texture_Properties_Mipmap" xml:space="preserve">
+    <value>Mipmap:</value>
+  </data>
+  <data name="Texture_Properties_Size" xml:space="preserve">
+    <value>尺寸:</value>
+  </data>
+  <data name="Texture_System_Flags" xml:space="preserve">
+    <value>系统标志</value>
+  </data>
+  <data name="Skeleton_Page_Title" xml:space="preserve">
+    <value>骨骼</value>
+  </data>
+  <data name="Skeleton_Properties" xml:space="preserve">
+    <value>骨骼属性</value>
+  </data>
+  <data name="Skeleton_Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Skeleton_SubItems" xml:space="preserve">
+    <value>骨骼子项</value>
+  </data>
+  <data name="Skeleton_Name" xml:space="preserve">
+    <value>名称:</value>
+  </data>
+  <data name="Skeleton_Type" xml:space="preserve">
+    <value>类型:</value>
+  </data>
+  <data name="Skeleton_BoundingBoxMin" xml:space="preserve">
+    <value>边界盒最小:</value>
+  </data>
+  <data name="Skeleton_BoundingBoxMax" xml:space="preserve">
+    <value>边界盒最大:</value>
+  </data>
+  <data name="Skeleton_BoundingBoxPadding" xml:space="preserve">
+    <value>边界盒内边距:</value>
+  </data>
+  <data name="Skeleton_ShowBoneBody" xml:space="preserve">
+    <value>显示骨骼实体</value>
+  </data>
+  <data name="Skeleton_ShowD6Joint" xml:space="preserve">
+    <value>显示D6关节</value>
+  </data>
+  <data name="Skeleton_ShowIKJoint" xml:space="preserve">
+    <value>显示IK关节</value>
+  </data>
+  <data name="Skeleton_ExportSingleAsset" xml:space="preserve">
+    <value>导出为单独文件</value>
+  </data>
+  <data name="SkeletonCollision_Page_Title" xml:space="preserve">
+    <value>碰撞体</value>
+  </data>
+  <data name="SkeletonCollision_List" xml:space="preserve">
+    <value>碰撞体列表</value>
+  </data>
+  <data name="SkeletonCollision_Add" xml:space="preserve">
+    <value>添加碰撞体</value>
+  </data>
+  <data name="SkeletonCollision_Remove" xml:space="preserve">
+    <value>移除碰撞体</value>
+  </data>
+  <data name="Preview_Skeleton" xml:space="preserve">
+    <value>骨骼</value>
+  </data>
+  <data name="Preview_Joint" xml:space="preserve">
+    <value>关节</value>
+  </data>
+  <data name="Preview_Collider" xml:space="preserve">
+    <value>碰撞体</value>
+  </data>
+  <data name="Preview_Skeleton_Tooltip" xml:space="preserve">
+    <value>显示/隐藏骨骼实体</value>
+  </data>
+  <data name="Preview_Joint_Tooltip" xml:space="preserve">
+    <value>显示/隐藏关节轴</value>
+  </data>
+  <data name="Preview_Collider_Tooltip" xml:space="preserve">
+    <value>显示/隐藏碰撞体线框</value>
+  </data>
+  <data name="AnimationClip_Page_Title" xml:space="preserve">
+    <value>动画剪辑</value>
+  </data>
+</root>

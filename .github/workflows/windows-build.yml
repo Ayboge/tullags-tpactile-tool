@@ -1,0 +1,40 @@
+name: Windows Build
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore TpacTool.sln
+
+      - name: Build TpacTool
+        run: msbuild TpacTool.sln /m /p:Configuration=Release /p:Platform="Any CPU" /verbosity:minimal
+
+      - name: Package application
+        shell: pwsh
+        run: |
+          Compress-Archive -Path TpacTool\bin\Release\* -DestinationPath Tullags-Tpactile-Tool-Windows.zip -Force
+
+      - name: Upload Windows build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tullags-Tpactile-Tool-Windows
+          path: Tullags-Tpactile-Tool-Windows.zip
+          if-no-files-found: error
+          retention-days: 30
