@@ -21,6 +21,12 @@ namespace TpacTool.Lib
 		private const int TileInterior = 128;
 		private const int TileTableWidth = 2048;
 		private const int TileTableHeight = 512;
+		private static readonly string[] TextureNameSuffixes =
+		{
+			"_base_color", "_diffuse", "_normal", "_specular",
+			"_d_4k", "_n_4k", "_s_4k", "_c_4k",
+			"_color", "_d", "_n", "_s", "_c"
+		};
 		private static readonly Dictionary<string, TileSetSource> SourceCache =
 			new Dictionary<string, TileSetSource>(StringComparer.OrdinalIgnoreCase);
 
@@ -187,12 +193,27 @@ namespace TpacTool.Lib
 
 		private static string FindVirtualName(Dictionary<string, string> validMaterials, Texture texture)
 		{
-			string virtualName;
-			if (validMaterials.TryGetValue(NormalizeName(texture.Name), out virtualName))
-				return virtualName;
-			if (!String.IsNullOrWhiteSpace(texture.Source) &&
-				validMaterials.TryGetValue(NormalizeName(texture.Source), out virtualName))
-				return virtualName;
+			var names = new[] { texture.Name, texture.Source };
+			foreach (var name in names)
+			{
+				if (String.IsNullOrWhiteSpace(name))
+					continue;
+
+				var normalized = NormalizeName(name);
+				string virtualName;
+				if (validMaterials.TryGetValue(normalized, out virtualName))
+					return virtualName;
+
+				foreach (var suffix in TextureNameSuffixes)
+				{
+					if (normalized.EndsWith(suffix, StringComparison.OrdinalIgnoreCase))
+					{
+						var baseName = normalized.Substring(0, normalized.Length - suffix.Length);
+						if (validMaterials.TryGetValue(baseName, out virtualName))
+							return virtualName;
+					}
+				}
+			}
 			return null;
 		}
 
